@@ -1,0 +1,278 @@
+     *{
+        padding: 0px;
+        margin: 0px;
+        background-color: rgb(236, 249, 249);
+     }
+     
+     p {
+     font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     font-style: normal;
+    }
+
+    h5 {
+      
+     font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     font-style: medium;
+     }
+
+     h1 {
+     font-family: "Poppins", sans-serif;
+     font-weight: 500;
+     font-style: bold;
+     }
+
+     h3{
+     font-family: "Poppins", sans-serif;
+     font-weight: 600;
+     font-style: bold;
+     }
+
+     .gparent{
+            background-color: rgb(236, 249, 249);
+            padding: 10px;
+            box-shadow: 0px 5px 10px rgb(209, 209, 230);
+        }
+
+      .parents {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 80%;
+        margin: auto;
+      }
+
+      .logo img {
+        width: 150px;
+      }
+      .menuP {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+      }
+
+      .menuP p {
+        font-size: 17px;
+        font-weight: 600px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 
+      }
+      .headerBTN button {
+        font-size: 18px;
+        color: white;
+        font-weight: 500px;
+        padding: 12px 25px;
+        border-radius: 8px;
+        background-color: rgb(22, 150, 253);
+        border: none;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 
+      }
+
+      .headerBTN button:hover {
+        background-color: rgb(6, 6, 6);
+        border: 1px solid;
+        border-color: none;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 
+      }
+      .hparent{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 80%;
+          margin: auto;
+          height: 80vh;
+          gap: 60px;
+        }
+
+        .hparent h5{
+         font-size: 40px;
+         color: rgb(22, 150, 253) ;
+         line-height: 1;  
+         padding-bottom: 15px;
+        }
+
+        .hparent h1{
+          font-size: 60px;
+          color: rgb(22, 150, 253);
+          line-height: 1;
+          letter-spacing: 1;
+        }
+
+        .hparent p{
+          font-size: 15px;
+          color: black;
+          padding-top: 10px;
+          padding-bottom:20px;
+        }
+
+        .hparent button{
+        font-size: 18px;
+        color: white;
+        font-weight: 500px;
+        padding: 12px 25px;
+        border-radius: 8px;
+        background-color: rgb(22, 150, 253);
+        border: none;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 
+        }
+
+        .hparent button:hover{
+        background-color: rgb(6, 6, 6);
+        border: 1px solid;
+        border-color: none;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 
+        }
+
+        .hparent2{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 80%;
+          margin: auto;
+          height: 80vh;
+          gap: 60px;
+        }
+
+        .hparent2 h3{
+          font-size: 35px;
+          padding-bottom:20px;
+        }
+
+        .hparent2 p{
+          padding-bottom: 20px;
+        }
+
+        .hparent2 button{
+        font-size: 18px;
+        color: white;
+        font-weight: 500px;
+        padding: 12px 25px;
+        border-radius: 8px;
+        background-color: black;
+        border: none;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, 
+        }
+
+        .hparent2 button:hover{
+          background-color: rgb(22, 150, 253);
+          border: 1px;
+          border-color: none;
+        }
+          
+        .hparent3{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 80%;
+      margin: auto;
+      height: 50vh;
+      gap: 260px;
+     }
+
+     .hparent3 button{
+       font-size: 18px;
+       color: white;
+       font-weight: bold;
+       padding: 10px 25px;
+       border-radius: 8px;
+       background-color: rgb(22, 150, 253);
+       border: none;
+       font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, ;
+     }
+
+     .hparent4{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 80%;
+      margin: auto;
+      height: 3vh;
+      gap: 70px;
+     }
+
+     .hparent5{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 80%;
+      margin: auto;
+      height: 60vh;
+      gap: 70px;
+     }
+
+           .hparent6{
+        display: flex;
+        justify-content: left;
+        width: 80%;
+        margin: auto;
+        height: 50vh;
+      }
+
+      .hparent6 h3{
+        font-size: 30px;
+        padding-bottom: 50px;
+      }
+
+      .hparent7{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        margin: auto;
+        height: 25vh;
+        gap: 10px;
+      }
+
+      .hparent7 h1{
+        font-size: 25px;
+      }
+
+      .hparent8{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        margin: auto;
+        height: 50vh;
+      }
+
+      .hparent8{
+        font-size: 25;
+        padding-top: 120px;
+        padding-bottom: 10px;
+      }
+
+      .hparent9{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        margin: auto;
+        height: 10px;
+        gap: 5px;
+      }
+
+      .hparent9 iframe{
+        padding-top: 0px;
+      }
+
+        .foot{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        margin: auto;
+        height: 95vh;
+        gap: 40px;
+      }
+
+      .foot h3{
+        font-size: 20px;
+        line-height: 80px;
+      }
+
+      .foot p{
+        line-height: 30px;
+       
+      }
+        
